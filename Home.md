@@ -1,6 +1,6 @@
 # rascal
 
-_rascal_ is an R package and Shiny web application for scaling relative copy number data generated from shallow whole genome sequencing of cancer samples to absolute values and, in doing so, estimating the tumour ploidy and cellularity of the sample.
+**_rascal_** (**r**elative to **a**bsolute copy number **scal**ing) is an R package and Shiny web application for scaling relative copy number data generated from shallow whole genome sequencing of cancer samples to absolute values and, in doing so, estimating the tumour ploidy and cellularity of the sample.
 
 ## Description
 
@@ -10,13 +10,13 @@ For some research projects, it is desirable to obtain absolute copy numbers and 
 
 The approach used in this package is based on concepts introduced in the [ACE](https://bioconductor.org/packages/release/bioc/html/ACE.html) package developed by Bauke Ylstra's group at Amsterdam UMC, who are also the authors of QDNAseq. The mathematics underpinning this approach assume a single dominant clone so estimating ploidy and cellularity for heterogenous tumour samples may prove difficult with this method.
 
-## Installation and Usage
+## Installation and Usage
 
 Please see separate wiki pages for details on how to install and use the Shiny app and the underlying R functions.
 
 ## Acknowledgements
 
-_rascal_ is developed and maintained by Matt Eldridge in the [CRUK CI Bioinformatics Core](https://www.cruk.cam.ac.uk/core-facilities/bioinformatics-core) in collaboration with:
+**_rascal_** is developed and maintained by Matt Eldridge in the [CRUK CI Bioinformatics Core](https://www.cruk.cam.ac.uk/core-facilities/bioinformatics-core) in collaboration with:
 
 * Carolin Sauer
 * Geoff Macintyre
