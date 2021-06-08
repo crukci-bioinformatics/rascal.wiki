@@ -10,3 +10,43 @@ For some research projects, it is desirable to obtain absolute copy numbers and 
 
 The approach used in this package is based on concepts introduced in the [ACE](https://bioconductor.org/packages/release/bioc/html/ACE.html) package developed by Bauke Ylstra's group at Amsterdam UMC, who are also the authors of QDNAseq. The mathematics underpinning this approach assume a single dominant clone so estimating ploidy and cellularity for heterogenous tumour samples may prove difficult with this method.
 
+## Installation and Usage
+
+Please see separate wiki pages for details on how to install and use the Shiny app and the underlying R functions.
+
+## Acknowledgements
+
+_rascal_ is developed and maintained by Matt Eldridge in the [CRUK CI Bioinformatics Core](https://www.cruk.cam.ac.uk/core-facilities/bioinformatics-core) in collaboration with:
+
+* Carolin Sauer
+* Geoff Macintyre
+* James Brenton's group at CRUK CI
+* Florian Markowetz's group at CRUK CI
+
+## License
+
+The _rascal_ package is made available under the MIT license.
+
+`
+MIT License
+
+Copyright (c) 2021 CRUK Cambridge Institute - Bioinformatics Core
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+`
