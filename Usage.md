@@ -1,5 +1,3 @@
-# Usage
-
 ## Running the Shiny interactive web application
 
 The following command will start the rascal Shiny app within a web browser.
