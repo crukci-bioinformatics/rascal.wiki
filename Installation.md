@@ -14,6 +14,12 @@ library(devtools)
 install_github("crukci-bioinformatics/rascal")
 ```
 
+This will install the latest development version of rascal. To install a stable release instead, add the version tag as follows.
+
+```
+install_github("crukci-bioinformatics/rascal@0.6.0")
+```
+
 ## Option 2 - installing from a release tarball
 
 Install dependencies from within an R session.
