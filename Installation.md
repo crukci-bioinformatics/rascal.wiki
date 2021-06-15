@@ -35,7 +35,7 @@ R CMD INSTALL rascal_0.6.0.tgz
 
 ## Optional dependencies
 
-The Shiny web application and the utility script `fit_absolute_copy_numbers.R` can load segmented relative copy number data processed by [QDNAseq](https://bioconductor.org/packages/release/bioc/html/QDNAseq.html) in the form of a serialized QDNAseqCopyNumbers R object saved as an RDS file. The Biobase and QDNAseq Bioconductor R packages will also need to be installed if working with copy number data in this format.
+The Shiny web application and the utility script `fit_absolute_copy_numbers.R` can load segmented relative copy number data processed by QDNAseq in the form of a serialized QDNAseqCopyNumbers R object saved as an RDS file. The Biobase and QDNAseq Bioconductor R packages will also need to be installed if working with copy number data in this format.
 
 ```
 install.packages("BiocManager")
