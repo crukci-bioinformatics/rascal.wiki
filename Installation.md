@@ -17,7 +17,7 @@ install_github("crukci-bioinformatics/rascal")
 This will install the latest development version of rascal. To install a stable release instead, add the version tag as follows.
 
 ```
-install_github("crukci-bioinformatics/rascal@0.6.0")
+install_github("crukci-bioinformatics/rascal@0.7.0")
 ```
 
 ## Option 2 - installing from a release tarball
@@ -36,7 +36,7 @@ install.packages("DT")
 Download a release tarball from https://github.com/crukci-bioinformatics/rascal/releases and install by running the following at the command prompt (not within R).
 
 ```
-R CMD INSTALL rascal_0.6.0.tgz
+R CMD INSTALL rascal_0.7.0.tgz
 ```
 
 ## Optional dependencies
